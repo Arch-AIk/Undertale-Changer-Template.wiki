@@ -103,8 +103,37 @@ Undertale原作，在我的模板内可认为由以下两部分组成：
 
 目前，你只需要对这些个文件夹的分类有个大致印象就好。详细内容会在下文进行讲述。
 
-## 全局设置
-**如果你对修改全局框架的需求不大，或者单纯就是看不下去下文，可以先看看[地图内场景](#地图内场景)/[战斗场景](#战斗场景)的内容，遇到不懂的部分再回来。**
+
+
+
+
+## 地图内场景
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3dd93445-48ac-4a9e-a733-f9464018eea9)
+
+_这是一个地图内场景，当然了。_
+### 玩家控制
+地图内场景里，玩家控制脚本为Player Behaviour。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/d6ed9672-e89c-4697-887c-c44ccc97ca1a)
+
+
+### 背包
+### 事件
+### 做一个新的地图
+
+## 战斗场景
+### 我方回合
+### 敌方回合
+### 场景布置
+
+## 杂项场景
+### 故事场景（Story）
+### 标题场景（Start）
+### 菜单场景（Menu）
+### 重命名场景（Rename）
+
+## 全局设置（施工中）
+**如果你对修改全局框架的需求不大，或者单纯就是看不下去下文，可以以后再看，下文属于比较进阶的内容。**
 ### 概述
 我们之前提到了Assets/Scripts内的文件夹，也许你注意到了，Control文件夹的描述很特殊。_是的它特别长_
 
@@ -124,7 +153,7 @@ Undertale原作，在我的模板内可认为由以下两部分组成：
 
 ***
 
-现在，我们要开始讲解第一个脚本，也是整个项目中最重要的脚本，**MainControl**。
+现在，我们要开始讲解整个项目中最重要的脚本，**MainControl**。
 
 MainControl是干啥的？上面的这些xxxControl，都需要通过MainControl来获取，并且MainControl还负责对一些其余数据和语言包的导入。
 
@@ -203,28 +232,3 @@ typeWritter.TypeOpen("<color=red>text123</color>", false, 0, 0, textUI);
 ### 设置系统
 ### 存档系统
 ### 多语言
-
-## 杂项场景
-### 故事场景（Story）
-### 标题场景（Start）
-### 菜单场景（Menu）
-### 重命名场景（Rename）
-
-## 地图内场景
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3dd93445-48ac-4a9e-a733-f9464018eea9)
-
-_这是一个地图内场景，当然了。_
-### 玩家控制
-地图内场景里，玩家控制脚本为Player Behaviour。
-
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/d6ed9672-e89c-4697-887c-c44ccc97ca1a)
-
-
-### 背包
-### 事件
-### 做一个新的地图
-
-## 战斗场景
-### 我方回合
-### 敌方回合
-### 场景布置
