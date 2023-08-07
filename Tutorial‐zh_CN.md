@@ -41,11 +41,13 @@ Undertale Changer Template的开发模式也许和上述模板/引擎很不一�
 那就来吧。
 
 ## 须知
-在下文的内容中，我假定你已经学习过C# 教程，基本掌握C#语言。
+在下文的内容中，我假定你已经学习过C#教程，基本掌握C#语言。
 
 同时也一定程度上学习过如何使用Unity引擎（尤其是它的2D包的相关内容）。
 
-你可以在广袤的互联网上随意寻找点教程看。
+并且你是第一次使用此模板。
+
+C#与Unity相关教程可以在广袤的互联网上随意寻找。
 
 但如果你问我是从哪里起步的。我的回答是[这个](https://www.runoob.com/csharp/csharp-tutorial.html)和[这个](https://www.bilibili.com/video/BV1Gx411U7Hb/)。（均为C#中文教程）
 
@@ -53,3 +55,14 @@ Undertale Changer Template的开发模式也许和上述模板/引擎很不一�
 
 至于Unity引擎的学习教程，网上有又新又好的，去找就是了。
 
+## 开始
+在你第一次打开模板的时候，它应该打开了一个空的场景。大概是长这样。（如果不是也没关系，待会的步骤是一样的）
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/38bde5c2-790c-485b-a82f-e311ccac5e3b)
+
+由于你第一次使用模板，所以我先教你运行一下整个模板，以此看看模板内大概的样子。
+
+首先找到模板下面的Scenes文件夹，这里面存放着所有模板内的场景。
+
+然后顺着Assets/Scenes/Menu/Story/Story.unity路径，打开Story场景，这就是原版的讲故事场景。
+
+点播放，然后按照你玩原版的那个方式，稍微玩一下吧。
