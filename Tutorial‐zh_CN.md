@@ -40,4 +40,16 @@ Undertale Changer Template的开发模式也许和上述模板/引擎很不一�
 
 那就来吧。
 
-## 场景
+## 须知
+在下文的内容中，我假定你已经学习过C# 教程，基本掌握C#语言。
+
+同时也一定程度上学习过如何使用Unity引擎（尤其是它的2D包的相关内容）。
+
+你可以在广袤的互联网上随意寻找点教程看。
+
+但如果你问我是从哪里起步的。我的回答是[这个](https://www.runoob.com/csharp/csharp-tutorial.html)和[这个](https://www.bilibili.com/video/BV1Gx411U7Hb/)。（均为C#中文教程）
+
+此外，建议你收藏[Unity脚本API网站](https://docs.unity3d.com/cn/2021.3/ScriptReference/index.html)，以查询Unity API相关内容。
+
+至于Unity引擎的学习教程，网上有又新又好的，去找就是了。
+
