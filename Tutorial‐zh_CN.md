@@ -103,10 +103,6 @@ Undertale原作，在我的模板内可认为由以下两部分组成：
 
 目前，你只需要对这些个文件夹的分类有个大致印象就好。详细内容会在下文进行讲述。
 
-
-
-
-
 ## 地图内场景
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3dd93445-48ac-4a9e-a733-f9464018eea9)
 
@@ -197,6 +193,7 @@ MainCamera里面的CameraFollowPlayer就是设置摄像机跟随用的，可以�
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/6bb41f7f-a6ea-431f-8b83-0180825fbbf4)
 
+然后这个场景就有点样子了，你可以随便乱跑然后不会飞出去之类的。但它现在没法进行任何交互，但不急，我们马上就要提到它了。
 
 ### 事件
 ### 杂项脚本简介
