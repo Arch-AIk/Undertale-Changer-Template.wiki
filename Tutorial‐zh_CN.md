@@ -102,7 +102,7 @@ Undertale原作，在我的模板内可认为由以下两部分组成：
 
 ## 全局设置
 ### 概述
-我们刚刚提到了Assets/Scripts内的文件夹，也许你注意到了，Control文件夹的描述很特殊。_是的它特别长_
+我们之前提到了Assets/Scripts内的文件夹，也许你注意到了，Control文件夹的描述很特殊。_是的它特别长_
 
 我们提到它里面的脚本是“用以创建Resources下的数据存储文件”的，如果你不明白这是什么意思，那么现在点开Assets/Resources文件夹，你会发现里面放着挺多东西的。就像这样。
 
@@ -116,9 +116,22 @@ Undertale原作，在我的模板内可认为由以下两部分组成：
 * OverworldControl存储一些通用数据（大多数用于Overworld）
 * PlayerControl存储玩家的数据（同时它也被存档系统所读存）
 
-同样的，有个印象就行。
+同样的，有个印象就行，我们会在对应的地方详细讲解它们。
 
+***
+现在，我们要开始讲解第一个脚本，也是整个项目中最重要的脚本，**MainControl**。
 
+MainControl是干啥的？上面的这些xxxControl，都需要通过MainControl来获取，并且MainControl还负责对一些其余数据和语言包的导入。
+
+让我们去看看场景内，然后你会发现，每一个场景里面都有一个预制体叫做**MainControlSummon**。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/b135592a-e5a7-483b-9aa2-6f937bc92e69)
+
+正如其名，它是生成总控的脚本，此外他还会生成设置系统（场景内新生成的Canvas）和音频系统，这都是我们这部分要讲的内容。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3ddea607-7a18-4d75-8704-17cbde12de2f)
+
+它生成的总控、设置系统与音频系统都不会在场景切换时销毁。
 
 
 
@@ -126,6 +139,7 @@ Undertale原作，在我的模板内可认为由以下两部分组成：
 ### 打字机
 ### 后处理
 ### 物品系统
+### 音频系统
 ### 设置系统
 ### 存档系统
 ### 多语言
