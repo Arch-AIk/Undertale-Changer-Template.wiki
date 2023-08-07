@@ -193,7 +193,13 @@ MainCamera里面的CameraFollowPlayer就是设置摄像机跟随用的，可以�
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/6bb41f7f-a6ea-431f-8b83-0180825fbbf4)
 
-然后这个场景就有点样子了，你可以随便乱跑然后不会飞出去之类的。但它现在没法进行任何交互，但不急，我们马上就要提到它了。
+然后这个场景就有点样子了，你可以随便乱跑然后不会飞出去之类的。不过还没声。我们在MainControlSummon中解决这个问题。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/1764d545-f37a-4e1a-b8c5-ae34e3c3e5f2)
+
+把BGM拖上去，然后照着上面的信息写就完事了，一般来说，你只需要把BGM加上，别的不用管。
+
+但它现在没法进行任何交互，但不急，我们马上就要提到它了。
 
 ### 事件
 ### 杂项脚本简介
