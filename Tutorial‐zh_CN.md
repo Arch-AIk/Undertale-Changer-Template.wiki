@@ -193,6 +193,9 @@ if (MainControl.instance.PlayerControl.hp < MainControl.instance.PlayerControl.h
 ```
 typeWritter.TypeOpen("<color=red>text123</color>", false, 0, 0, textUI);
 ```
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/ba4a03cb-6e22-4805-80f6-c0bd97fa9606)
+
+
 ### 后处理
 ### 物品系统
 ### 音频系统
