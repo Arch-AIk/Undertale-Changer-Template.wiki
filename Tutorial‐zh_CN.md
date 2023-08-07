@@ -120,7 +120,7 @@ _这是一个地图内场景，当然了。_
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/faa7cdbf-9d00-4cf6-9a16-4c32755914e7)
 
-这是这个场景模板的存储位置：
+这是这个场景模板的存储位置（你知道就行 别打开它 除非你知道你在做什么）：
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/c8d6f65b-c94a-4581-bbf6-3a17ada76eb1)
 
