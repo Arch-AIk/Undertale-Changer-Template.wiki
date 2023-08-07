@@ -144,6 +144,59 @@ _这是一个地图内场景，当然了。_
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/7dbc246b-e4ff-4b45-b800-9d41d1a53d20)
 
+然后给你的瓦片地图加一个碰撞体。我知道可以用Tilemap Collider 2D，但我还是比较习惯用Edge Collider 2D。所以按你喜欢的方式加个碰撞——
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/17737e08-873e-4fbc-a4bc-2c5cf5500843)
+
+但这时，如果你运行了场景，它会报一个错，如下。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/7ab5263b-cfc1-479c-88b9-140da9b0999e)
+
+我们顺着报错去找出错的代码，就会找到下面这玩意儿。
+```
+...
+  string LoadLanguageData(string path)
+    {
+        if (languagePack < languagePackInsideNum)
+        {
+            return Resources.Load<TextAsset>("TextAssets/LanguagePacks/" + GetLanguageInsideId(languagePack) + "/" + path).text;
+        }
+        else
+        {
+            return File.ReadAllText(Directory.GetDirectories(Application.dataPath + "\\LanguagePacks")[languagePack - languagePackInsideNum] + "\\" + path + ".txt");
+        }
+    }
+...
+```
+
+这里的代码是负责加载语言包的，而每个地图内场景都有一个对应的txt文件，用于存储该场景内的所有数据（对话等）。
+
+我们的解决方案也很简单，顺着**内置语言包**路径（Assets\Resources\TextAssets\LanguagePacks）找到你目前在使用的语言包，然后在里面的“Overworld”文件夹里，你看到的都是与项目内场景同名的txt文件。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/15a1e9c1-cc66-49a3-99e8-bc4fa128d857)
+
+咱也加上咱的场景就是了。
+
+一些格式和特殊富文本的写法可以打开Example-Corridor看里面的注释。
+
+但具体的事件呢，咱待会再写。现在就放一个空的txt在这就得了。
+
+现在进场景，我们发现摄像机在我们走到左边的时候卡住不动，这是因为我们还没有设置摄像机跟随。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/db562ca1-b90b-42cb-8a18-89f0feaac508)
+
+MainCamera里面的CameraFollowPlayer就是设置摄像机跟随用的，可以把frisk扔到地图的最左边或者最右边，然后改这个脚本的数值测试摄像机锁定的范围。
+
+当然，也可以吧Limit的√去掉，这样就没跟随限制了。
+
+如果不需要跟随，把这个脚本去掉就行。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/71c2c8e9-9f4d-48fd-93bd-d3efa00c8313)
+
+设置好的效果：
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/6bb41f7f-a6ea-431f-8b83-0180825fbbf4)
+
 
 ### 事件
 ### 杂项脚本简介
