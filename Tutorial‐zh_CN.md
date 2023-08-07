@@ -127,11 +127,11 @@ MainControl是干啥的？上面的这些xxxControl，都需要通过MainControl
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/b135592a-e5a7-483b-9aa2-6f937bc92e69)
 
-正如其名，它是生成总控的脚本，此外他还会生成设置系统（场景内新生成的Canvas）和音频系统，这都是我们这部分要讲的内容。
+正如其名，它是生成总控的脚本，此外他还会生成设置系统和音频系统，这都是我们这部分要讲的内容。
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3ddea607-7a18-4d75-8704-17cbde12de2f)
 
-它生成的总控、设置系统与音频系统都不会在场景切换时销毁。
+它生成的总控（MainControl）、设置系统（Canvas）与音频系统（BGM Source）都不会在场景切换时销毁。
 
 
 
