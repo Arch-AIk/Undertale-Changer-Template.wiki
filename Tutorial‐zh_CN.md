@@ -136,6 +136,10 @@ _这是一个地图内场景，当然了。_
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/1108ed99-a017-4c07-94a5-9d022bf88b49)
 
+然后可以存储一下，放在Scene文件夹里面，如图。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/7dbc246b-e4ff-4b45-b800-9d41d1a53d20)
+
 
 ### 事件
 ### 杂项脚本简介
