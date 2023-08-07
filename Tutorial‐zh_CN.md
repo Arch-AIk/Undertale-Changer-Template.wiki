@@ -14,7 +14,7 @@
 
 如果你想做一个Undertale的同人游戏，那方法实在是太多了。
 
-* 单纯的只有一个战斗？你完全可以使用同为Unity引擎编写的[Unitale](https://github.com/lvk/Unitale)或者[CreateYourFrisk](https://github.com/RhenaudTheLukark/CreateYourFrisk)，使用lua编写mod并用它们运行，更轻量，也更好上手。
+* 单纯的只有一个战斗？你完全可以使用同为Unity引擎编写的[Unitale](https://github.com/lvk/Unitale)或者[CreateYourFrisk](https://github.com/RhenaudTheLukark/CreateYourFrisk)，使用Lua编写mod并用它们运行，更轻量，也更好上手。
 
 * 或者你想更进一步？[TML的UNDERTALE Engine](https://github.com/TML233/UndertaleEngine/)，它使用了编写原版Undertale的游戏引擎——GameMaker Studio开发，并且可以实现所有原版Undertale的功能。
 
