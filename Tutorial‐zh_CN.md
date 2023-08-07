@@ -111,20 +111,41 @@ Undertale原作，在我的模板内可认为由以下两部分组成：
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3dd93445-48ac-4a9e-a733-f9464018eea9)
 
 _这是一个地图内场景，当然了。_
-### 玩家控制
-地图内场景里，玩家控制脚本为Player Behaviour。
 
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/d6ed9672-e89c-4697-887c-c44ccc97ca1a)
-
-
-### 背包
-### 事件
 ### 做一个新的地图
+
+要做一个新的地图，我们需要新建一个场景。
+
+按下Ctrl + N，在新建场景的页面，你会看到一个叫Overworld scene的场景模板：
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/faa7cdbf-9d00-4cf6-9a16-4c32755914e7)
+
+这是这个场景模板的存储位置：
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/c8d6f65b-c94a-4581-bbf6-3a17ada76eb1)
+
+新建场景后，就会出现这么一个啥都没有的新的场景。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/f114513e-c22d-4897-9320-4eec5eb8d7d3)
+
+名为Grid的Obj就是瓦片地图，你可以随心所欲的开始铺瓦片，但要注意，瓦片的排序图层一般来说就是“Tilemap”，如图。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/57dbdfed-736f-4b7b-b22c-a03359c34f8a)
+
+随便摆了一下。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/1108ed99-a017-4c07-94a5-9d022bf88b49)
+
+
+### 事件
+### 杂项脚本简介
+地图内场景里的玩家控制脚本为**Player Behaviour**。
 
 ## 战斗场景
 ### 我方回合
 ### 敌方回合
 ### 场景布置
+### 杂项脚本简介
 
 ## 杂项场景
 ### 故事场景（Story）
