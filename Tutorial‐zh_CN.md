@@ -136,7 +136,11 @@ _这是一个地图内场景，当然了。_
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/1108ed99-a017-4c07-94a5-9d022bf88b49)
 
-然后可以存储一下，放在Scene文件夹里面，如图。
+适当加一点光源和后处理。（没错直接搬的Ruins示例场景）
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/62d1cf25-6430-40d5-9da9-8e41f332adce)
+
+然后可以存储一下，改个**令你印象深刻的名字**，放在Scene文件夹里面，如图。
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/7dbc246b-e4ff-4b45-b800-9d41d1a53d20)
 
