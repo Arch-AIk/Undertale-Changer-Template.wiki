@@ -198,9 +198,18 @@ if (MainControl.instance.PlayerControl.hp < MainControl.instance.PlayerControl.h
 ### 重命名场景（Rename）
 
 ## 地图内场景
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3dd93445-48ac-4a9e-a733-f9464018eea9)
+
+_这是一个地图内场景，当然了。_
 ### 玩家控制
+地图内场景里，玩家控制脚本为Player Behaviour。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/d6ed9672-e89c-4697-887c-c44ccc97ca1a)
+
+
 ### 背包
 ### 事件
+### 做一个新的地图
 
 ## 战斗场景
 ### 我方回合
