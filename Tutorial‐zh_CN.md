@@ -70,6 +70,8 @@ C#与Unity相关教程可以在广袤的互联网上随意寻找。
 等你玩完一遍之后，我们就可以真正地开始了。
 
 ## 总述
+**模板内的脚本有注释，可以参考注释进行编写，此处给予模板大体介绍。**
+
 我在这里简单写一下此模板的编写思路。
 
 Undertale原作，在我的模板内可认为由以下两部分组成：
@@ -184,6 +186,13 @@ if (MainControl.instance.PlayerControl.hp < MainControl.instance.PlayerControl.h
 ```
 总控里面的大多数方法都有注释说明用法，你也可以自己写。
 ### 打字机
+把TypeWritter脚本挂在场景的某个物体上用于打字。
+打字机会检测形如\<xxx\>的富文本。
+示例：
+
+```
+typeWritter.TypeOpen("<color=red>text123</color>", false, 0, 0, textUI);
+```
 ### 后处理
 ### 物品系统
 ### 音频系统
