@@ -101,6 +101,7 @@ Undertale原作，在我的模板内可认为由以下两部分组成：
 目前，你只需要对这些个文件夹的分类有个大致印象就好。详细内容会在下文进行讲述。
 
 ## 全局设置
+**这部分可能相对有点枯燥，但是挺重要的。你如果看不下去，可以先看看地图内场景/战斗内场景的内容，遇到不懂的部分再回来。**
 ### 概述
 我们之前提到了Assets/Scripts内的文件夹，也许你注意到了，Control文件夹的描述很特殊。_是的它特别长_
 
@@ -119,6 +120,7 @@ Undertale原作，在我的模板内可认为由以下两部分组成：
 同样的，有个印象就行，我们会在对应的地方详细讲解它们。
 
 ***
+
 现在，我们要开始讲解第一个脚本，也是整个项目中最重要的脚本，**MainControl**。
 
 MainControl是干啥的？上面的这些xxxControl，都需要通过MainControl来获取，并且MainControl还负责对一些其余数据和语言包的导入。
@@ -133,9 +135,54 @@ MainControl是干啥的？上面的这些xxxControl，都需要通过MainControl
 
 它生成的总控（MainControl）、设置系统（Canvas）与音频系统（BGM Source）都不会在场景切换时销毁。
 
+以下是MainControl的使用方式之一。此代码取自PlayerBehaviour.cs，用于存档时回血。
 
+你可以看到我们通过MainControl获取到了PlayerControl的血量信息。
+```
+if (MainControl.instance.PlayerControl.hp < MainControl.instance.PlayerControl.hpMax)
+    MainControl.instance.PlayerControl.hp = MainControl.instance.PlayerControl.hpMax;
+```
 
+总控还有一个作用是存储一些会经常调用到的方法，如下。
 
+该方法用于切换场景时进行黑场过渡，一般来说模板内都会使用这个方法进行场景切换。（看不懂没关系 因为我估计你也不会去怎么改它）
+```
+  public void OutBlack(string scene, Color color, bool banMusic = false, float time = 0.5f, bool Async = true)
+    {
+        blacking = true;
+        if (banMusic)
+        {
+            AudioSource bgm = AudioController.instance.transform.GetComponent<AudioSource>();
+            if (time > 0)
+                DOTween.To(() => bgm.volume, x => bgm.volume = x, 0, time).SetEase(Ease.Linear);
+            else if(time == 0)
+                bgm.volume = 0;
+            else
+                DOTween.To(() => bgm.volume, x => bgm.volume = x, 0, Mathf.Abs(time)).SetEase(Ease.Linear);
+        }
+        OverworldControl.pause = true;
+        if (time > 0) 
+        { 
+            inOutBlack.DOColor(color, time).SetEase(Ease.Linear).OnKill(() => SwitchScene(scene));
+            if (!OverworldControl.hdResolution)
+                CanvasController.instance.frame.color = new Color(1, 1, 1, 0);
+        }
+        else if (time == 0)
+        {
+            inOutBlack.color = color;
+            SwitchScene(scene, Async);
+        }
+        else
+        {
+            time = Mathf.Abs(time);
+            inOutBlack.color = color;
+            inOutBlack.DOColor(color, time).SetEase(Ease.Linear).OnKill(() => SwitchScene(scene));
+            if (!OverworldControl.hdResolution)
+                CanvasController.instance.frame.color = new Color(1, 1, 1, 0);
+        }
+    }
+```
+总控里面的大多数方法都有注释说明用法，你也可以自己写。
 ### 打字机
 ### 后处理
 ### 物品系统
