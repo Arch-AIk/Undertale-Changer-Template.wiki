@@ -1,0 +1,43 @@
+# Undertale Changer Template Wiki - 教程
+## 前言
+我不知道你是怀着怎么样的一种心态，发现了Undertale Changer Template，并点开了它的Wiki的教程页面。
+* 也许你是一位从未接触过编程的新人，想尝试做同人游戏然后发现了这玩意儿。
+* 也许你曾使用过其他的引擎/模板，但是对其不满而辗转到这里。
+* 也许你的编程水平相当之高，只是偶然听闻。
+谁知道呢。
+
+不管怎样，Undertale Changer Template在它出现并开源的那一刻起，便属于每一个使用它的人。
+
+**……但你真的需要它吗？**
+
+我是说，从Undertale诞生的那一天起，直到现在。
+
+如果你想做一个Undertale的同人游戏，那方法实在是太多了。
+
+* 单纯的只有一个战斗？你完全可以使用同为Unity引擎编写的[Unitale](https://github.com/lvk/Unitale)或者[CreateYourFrisk](https://github.com/RhenaudTheLukark/CreateYourFrisk)，使用lua编写mod并用它们运行，更轻量，也更好上手。
+
+* 或者你想更进一步？[TML的UNDERTALE Engine](https://github.com/TML233/UndertaleEngine/)，它使用了编写原版Undertale的游戏引擎——GameMaker Studio开发，并且可以实现所有原版Undertale的功能。
+
+* 你都不满意吗？基于GameMaker Studio、Godot、Clickteam Fusion引擎，C++、Python等等语言的模板/引擎，我都数不清有多少个了，在github、gamejolt上面随便一搜，你的选择多得很，不是么？
+
+* 你真的，需要Undertale Changer Template吗？
+
+好好想想。
+
+***
+
+**Undertale Changer Template真的不是你最好的选择。**
+
+Undertale Changer Template没有上述的那些模板/引擎成熟，大概也没它们好用。
+
+Undertale Changer Template所制作的游戏内存占用更大。（虽然但是，我确实是一点内存优化也没做）
+
+Undertale Changer Template的开发模式也许和上述模板/引擎很不一样（虽然但是，我没用过那些引擎，我也不清楚），这意味着你可能需要一段时间学习。
+
+等等……
+
+不管怎样，我劝退的话已经扯完了。如果你还是坚持使用它的话。
+
+那就来吧。
+
+## 场景
