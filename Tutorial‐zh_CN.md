@@ -64,5 +64,27 @@ C#与Unity相关教程可以在广袤的互联网上随意寻找。
 首先找到模板下面的Scenes文件夹，这里面存放着所有模板内的场景。
 
 然后顺着Assets/Scenes/Menu/Story/Story.unity路径，打开Story场景，这就是原版的讲故事场景。
-
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/e4e764f4-efba-4b7b-b996-1f4fdaf7135e)
 点播放，然后按照你玩原作的方式，稍微玩一下吧。
+
+
+## 全局设置
+# 概述
+# 设置系统
+# 多语言
+# 多语言
+
+## 杂项场景
+# 故事场景（Story）
+# 标题场景（Start）
+# 菜单场景（Menu）
+# 重命名场景（Rename）
+
+## 战斗外场景
+# 玩家控制
+# 背包
+# 事件
+
+## 战斗场景
+# 我方回合
+# 敌方回合
