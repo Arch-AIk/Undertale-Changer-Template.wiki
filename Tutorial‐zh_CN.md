@@ -175,6 +175,8 @@ _这是一个地图内场景，当然了。_
 
 咱也加上咱的场景就是了。
 
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/6c5c8eb0-1a6a-4ce0-bfe6-518db5849bc9)
+
 一些格式和特殊富文本的写法可以打开Example-Corridor看里面的注释。
 
 但具体的事件呢，咱待会再写。现在就放一个空的txt在这就得了。
@@ -206,6 +208,43 @@ MainCamera里面的CameraFollowPlayer就是设置摄像机跟随用的，可以�
 ***
 
 ### 事件
+
+事件是干什么用的？简单来说，他就是让你在游戏内查看某个物体，或者在地图边界进入下一个场景用的。
+
+书接上回，我们的场景现在什么也调查不了，也没有离开场景的方法。
+
+添加一个事件很简单。我们需要在场景里面加一个物体，身上需要有2d碰撞体，就像这样。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/feec4b29-1a44-49dc-b12f-200cc2d7ca34)
+
+我的建议是可以把它放在Grid/Detectables下面，方便管理。（Detectables是一个新建坐标重置过的的空物体）
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/044c0701-4b97-4d81-b265-7c5cbe5fbff9)
+
+我们在上面添加OverworldObjTrigger，然后你会看到一大堆乱七八糟的选项，相关的作用上面的注释有写因此不再赘述。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/dcb8c8a3-0c76-4f6c-90ea-15b2b4be7b1b)
+
+我们只需要在调查的时候能弹出一些字来就好。例如什么“* 这是一个破墙”之类的。但首先，咱还没有把调查需要的文本写进去。
+
+还记得之前提过的**内置语言包**路径（Assets\Resources\TextAssets\LanguagePacks）么？找到你之前创建的txt文件。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/c0412aff-5d3b-44f0-8504-815b99edb70d)
+
+我们到里面去进行编辑。你可以参考Example-Corridor内的注释。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/85c933c3-d0d5-42ba-981a-8afca836fb99)
+
+如果你懒得看注释，那我简单解释一下。斜杠前面的是OverworldObjTrigger的检测文本，后面就是具体的文本内容。
+
+<image=-1>是打字的头像（-1是没有头像）。头像的精灵存储在BackpackCanvas里面的Sprite Changer里面。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/5ffe70ce-57e1-454c-be79-d29198ba78d3)
+
+<fx=0>是打字的音效。存储在Assets/Resources/AudioControl的FxClipType内。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8d1e8320-2ed6-4fc1-858c-efb79ea866d6)
+
 
 ***
 
