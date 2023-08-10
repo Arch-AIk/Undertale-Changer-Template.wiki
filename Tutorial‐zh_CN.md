@@ -308,7 +308,9 @@ _这是因为玩家在切换场景时，目的地的坐标会存储在Assets/Res
 
 然后，仿照Example-Corridor里的BackMenu的格式，编写文本如下。
 
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3c470deb-491f-4cde-a4c2-e26ab2732810)
+```
+Select\<image=-1><fx=1>* (This is a select text.)<enter><enter><fx=-1><size=5> </size>< >< >< >< >< >< >   Ok<size=5> </size>< >< >< >< >< >< >< >< >< > Nope<select>Select;
+```
 
 _（小知识，如果你看上面这一长串的玩意儿不顺眼，你可以适当添加换行。）_
 
