@@ -642,10 +642,45 @@ obj.transform.DORotate(new Vector3(0, 0, 360), 2,RotateMode.WorldAxisAdd).SetEas
 
 这个协程是用来做嵌套弹幕用的，但如果你乐意，你可以在_RoundExecute里面搞个case 100000然后写嵌套弹幕，效果一样（但这不是有病么）。
 
+最后，一定要记得及时回收弹幕！
+```
+objectPools[0].ReturnPool(obj.gameObject);
+```
+
 ***
-### 场景布置
+### 3D场景布置
 
 你应该很早就注意到战斗场景里面有两个摄像机。
+
+是的，得益于Unity（理所应当的）支持3D的（这一从它诞生以来就有的）优良传统，我们可以在场景里面弄一些3D元素出来。
+
+就像我布置的这个场景一样，我觉得布置场景也没啥好说的，学过Unity基础就都会搞。
+
+咱就简单提一嘴这俩摄像机的区别好了。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/6abe1491-248a-4dc8-8058-bfc681f3714d)
+
+在战斗场景内你需要注意，“Main Camera”默认不是主摄像机，Unity对主摄像机的判定是根据它的标签，而很显然，“Main Camera”的标签是Untagged。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/1c9c10e1-a5f9-4c36-a64b-6932e4a714b3)
+
+而3D Camera才是真的主摄像机，这点需要注意。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/519344d7-e50c-4e93-b647-3bce7b90a0b6)
+
+两个摄像机的拍摄内容在模板内显而易见。
+
+这是“Main Camera”。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/5ada1e61-7741-4c94-892f-2a4bedcb95da)
+
+这是3D Camera。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/f177e005-c723-44aa-8bca-0f05ed6d0278)
+
+在3D Camera的范围内随意布置你的场景吧。
+
+_Tips：理论上来说，你完全可以在我模板的基础上，试着把Overworld场景，或者整个模板……搞成3D的……或者2.5D。如果你有这能力，蛤？_
 
 ***
 ### 杂项脚本简介
@@ -748,6 +783,7 @@ if (MainControl.instance.PlayerControl.hp < MainControl.instance.PlayerControl.h
     }
 ```
 总控里面的大多数方法都有注释说明用法，你也可以自己写。
+
 
 ***
 
