@@ -232,8 +232,9 @@ MainCamera里面的CameraFollowPlayer就是设置摄像机跟随用的，可以�
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/c0412aff-5d3b-44f0-8504-815b99edb70d)
 
 我们到里面去进行编辑。你可以参考Example-Corridor内的注释。
-
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/de74b146-164a-44d3-a501-923d6412903c)
+```
+CrackedWall\<image=-1><fx=0>* This is a cracked wall.;
+```
 
 如果你懒得看注释，那我简单解释一下。斜杠前面的是OverworldObjTrigger的检测文本，后面就是具体的文本内容。
 
