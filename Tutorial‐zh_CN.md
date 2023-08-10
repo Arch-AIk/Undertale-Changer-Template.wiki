@@ -436,6 +436,7 @@ _Tip:\<gradient="White to Red - UTC"\>使用了TMP的渐变富文本。你也可
 
 **TriggerPlayerOut**：用于带动画器的Overworld物体，在玩家进入/离开时，执行代码/播放动画。
 
+
 ## 战斗场景
 ### 我方回合
 
