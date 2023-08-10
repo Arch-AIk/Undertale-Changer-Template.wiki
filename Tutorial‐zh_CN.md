@@ -401,7 +401,7 @@ Save\<image=-1><fx=0>* (The save filling you<enter>< >< >with <gradient="White t
 
 但存储后，房间的名称显示为null——不然呢？你还没有输入房间名称！
 
-在LanguagePacks\US\UI\Setting.txt里面加上Example-Study\Study Scene;
+在LanguagePacks\US\UI\Setting.txt里面另起一行，加上Example-Study\Study Scene;
 
 这下好了！
 
@@ -439,11 +439,43 @@ _Tip:\<gradient="White to Red - UTC"\>使用了TMP的渐变富文本。你也可
 
 ## 战斗场景
 
-我希望你不是直接跳过来看的，哈。
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/5620320d-468f-4e10-898f-bbdf222b931a)
+
+_我希望你不是直接跳过来看的，哈。_
 
 ***
 
 ### 我方回合
+上文提到的LanguagePacks文件夹中就有一个单独的文件夹叫Battle。
+
+里面有一个文本叫UIBattleText.txt，另外的Round文件夹里面存的都是回合里的敌人对话，这个我们待会再说。
+
+我们打开UIBattleText.txt，翻到下面。
+
+```
+Round\0\* Round 0.;
+Round\0\* Another version of Round 0<stop>.<stop>.<stop>.<stop>.<stop>.<stop>.<stop>;
+Round\1\* Welcome to Round 1<stop>.<stop>.<stop>.<enter>* Of course.;
+
+```
+```
+Act\NPC1\Check\* <getEnemiesName> <stop>-<stop> ATK<stop> <getEnemiesATK><stop> DEF<stop> <getEnemiesDEF><stop><enter>* What's this?;
+Act\NPC1\Pet\* You pet <getEnemiesName>.<stop><enter>* It makes a sound like "ow.";
+Act\NPC1\Glare\* You glare at it fiercely.<stop><enter>* When you gaze into the abyss<stop>.<stop>.<stop>.;
+Act\NPC1\Ignore\* You don't look at it.<stop>.<stop>.<stop><enter>< >< >Probably.<stop>.<stop>.;
+```
+```
+Act\NPC2\Check\* <getEnemiesName> <stop>-<stop> ATK<stop> <getEnemiesATK><stop> DEF<stop> <getEnemiesDEF><stop><enter>* What's this again?;
+Act\NPC2\Compliment\* You compliment <getEnemiesName> on its<enter>< >< >unique appearance.<stop><enter>* <getEnemiesName> looks very puzzled.;
+Act\NPC2\Hug\* You pick up <getEnemiesName>.<stop><enter>* <getEnemiesName> seems startled.<stop>.<stop>.<stop><passText>* But it feels happy.;
+Act\NPC2\Grin\* You let out an evil grin.<stop><enter>* <getEnemiesName> can't figure out<enter>< >< >what you're doing.;
+```
+Mercy\NPC1\Spare\Null;
+Mercy\NPC1\Flee\* You can't run away.;
+Mercy\NPC2\Spare\Null;
+Mercy\NPC2\Flee\* You can't run away.;
+Mercy\NPC2\Let It Go\* You wish.;
+```
 
 ***
 
