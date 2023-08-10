@@ -419,8 +419,11 @@ _Tip:\<gradient="White to Red - UTC"\>使用了TMP的渐变富文本。你也可
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/e1710671-c21c-4658-bc10-b89b30b6c884)
 
 **PlayerBehaviour**：地图内场景里的玩家控制脚本
+
 **BackpackBehaviour**：Overworld背包系统的管理器
+
 **CameraFollowPlayer**：Overworld摄像机跟随脚本
+
 **OverworldObjTrigger**：Overworld物体触发器
 
 
