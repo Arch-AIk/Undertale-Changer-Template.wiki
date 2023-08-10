@@ -296,8 +296,99 @@ _这是因为玩家在切换场景时，目的地的坐标会存储在Assets/Res
 
 ***
 
+### 选项事件
+
+有时候我们需要在场景里面添加选项。同样的，我们也要使用OverworldObjTrigger，但组件里不需要额外的设置，跟上文一样就行了。
+
+我们需要额外做的有两项，
+
+首先，你需要在BackpackCanvas里加上OverworldTalkSelect组件。直接加就行。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/fb3517f9-0b9d-4a4e-a2cb-99c54a77936e)
+
+然后，仿照Example-Corridor里的BackMenu的格式，编写文本如下。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3c470deb-491f-4cde-a4c2-e26ab2732810)
+
+_（小知识，如果你看上面这一长串的玩意儿不顺眼，你可以适当添加换行。）_
+
+请注意这串文本最后有一个<select>Select。这是检测文本是否为“选项事件”的关键。
+
+现在我们在场景里面配置好对应的触发物体，然后测试一下。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/504d785a-5957-45c2-b15c-9cc0676d8281)
+
+选项有了，但是你点哪个都没反应。这是因为你还没有写选择之后的代码。
+
+我们打开OverworldTalkSelect脚本，然后翻到Update里按下Z键后的相关代码。
+
+```
+ if (MainControl.instance.KeyArrowToControl(KeyCode.Z))
+            {
+                typeWritter.TypeStop();
+                switch (select)
+                {
+                    case 0://选择了左侧选项
+                        switch (typeText)
+                        {
+                            /*
+                            打字机示例
+                            case "XXX":
+
+                        typeWritter.TypeOpen(MainControl.instance.ScreenMaxToOneSon(MainControl.instance.OverworldControl.owTextsSave, texts[0]), false, 0, 1);
+                        break;
+                            */
+
+                            case "BackMenu":
+                                typeWritter.forceReturn = true;
+                                MainControl.instance.OutBlack("Menu", Color.black, true, 0f);
+                                AudioController.instance.audioSource.volume = 0;
+                                break;
+                            
+                            default:
+                                break;
+                        }
+                        break;
+                    case 1://选择了右侧选项
+                        break;
+                }
+                heart.color = Color.clear;
+                canSelect = false;
+                return;
+            }
+```
+
+我们的目的是，按下左侧选项，就会播放一个音效，然后没了。
+
+这也很简单。在上面  case "BackMenu":...break;的下面另外写上下面的代码。
+
+```
+case "Select":
+    AudioController.instance.GetFx(2, MainControl.instance.AudioControl.fxClipBattle);
+    break;
+```
+
+这里的Select就是<select>Select后面的这个Select。
+
+至此，再次运行，看看效果，你应该能听到选择左侧选项后清脆的“叮”声。
+
+***
+
+### 存档事件
+
+***
+
 ### 杂项脚本简介
-地图内场景里的玩家控制脚本为**Player Behaviour**。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/e1710671-c21c-4658-bc10-b89b30b6c884)
+
+**PlayerBehaviour**：地图内场景里的玩家控制脚本
+**BackpackBehaviour**：Overworld背包系统的管理器
+**CameraFollowPlayer**：Overworld摄像机跟随脚本
+**OverworldObjTrigger**：Overworld物体触发器
+
+
+
 
 ## 战斗场景
 ### 我方回合
