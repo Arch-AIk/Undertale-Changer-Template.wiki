@@ -443,6 +443,8 @@ _Tip:\<gradient="White to Red - UTC"\>使用了TMP的渐变富文本。你也可
 
 _我希望你不是直接跳过来看的，哈。_
 
+打开Assets/Scenes/Battle下的Battle场景，让我们开始吧。
+
 ***
 
 ### 我方回合
@@ -554,13 +556,76 @@ Mercy\NPC2\Let It Go\* You wish.;
                             }
 ```
 
-在对应位置加代码就行了。例如代码中内置的，在选择怪物0的第1个选项时会播放一个音效。
+在对应位置加代码就行了。例如代码里面写的那个GetFx，它会在选择怪物0的第1个选项时会播放一个音效。
 
 ***
 
 ### 敌方回合
 
-***
+在战斗场景的MainControlSummon上额外挂着一个RoundController，这就是回合的管理器，我们在这里面写敌方回合的弹幕。
+
+我们在里面会看到一个IEnumerator叫_RoundExecute。你会注意到这个IEnumerator接着一个<float>。这是因为我在项目中使用了[More Effective Coroutines \[FREE\]](https://assetstore.unity.com/packages/p/more-effective-coroutines-free-54975)，以此使协程可以暂停。你可以在[这里](http://trinary.tech/category/mec/)查看它的相关文档。
+
+模板内已经有一个示例回合了，我在这就简单废话几句吧。
+
+获取弹幕需要使用 objectPools[0]这个弹幕的内存池。
+```
+var obj = objectPools[0].GetFromPool().GetComponent<BulletController>();
+```
+以此获得一个弹幕。
+
+然后获得了弹幕之后还没完，你需要初始化它。
+
+初始化方法在模板的预设中如下。
+
+```
+    /// <param name="name">设置弹幕的Obj的名称，以便查找。</param>
+    /// <param name="typeName">设置弹幕的种类名称，如果种类名称与当前的弹幕一致，则保留原有的碰撞相关参数，反之清空。</param>
+    /// <param name="layer">玩家为100，战斗框边缘为50。可参考。</param>
+    /// <param name="sprite">一般在Resources内导入。</param>
+    /// <param name="size">设置判定箱大小，可设定多个List，但多数情况下需要避免其重叠。（NoFollow情况下设为(0,0)，会自动与sprite大小同步）</param>
+    /// <param name="offset">设定判定箱偏移，List大小必须与sizes相等。</param>
+    /// <param name="hit">设定碰撞箱伤害，List大小必须与sizes相等。</param>
+    /// <param name="followMode">设置碰撞箱跟随SpriteRenderer缩放的模式。</param>
+    /// <param name="startMask">设置Sprite遮罩模式。</param>
+    /// <param name="bulletColor">设置弹幕属性颜色数据</param>
+    /// <param name="startPosition">设置起始位置（相对坐标）。</param>
+    /// <param name="startRotation">设置旋转角度，一般只需更改Z轴。</param>
+    /// <param name="startScale">若弹幕不需拉伸，StartScale一般设置(1,1,1)。检测到Z为0时会归位到(1,1,1)。</param>
+    public void SetBullet(
+       string name,
+       string typeName,
+       int layer,
+       Sprite sprite,
+       Vector2 size,
+       int hit,
+       Vector2 offset,
+       Vector3 startPosition = new Vector3(),
+       BattleControl.BulletColor bulletColor = BattleControl.BulletColor.white,
+       SpriteMaskInteraction startMask = SpriteMaskInteraction.None,
+       Vector3 startRotation = new Vector3(),
+       Vector3 startScale = new Vector3(),
+       FollowMode followMode = FollowMode.NoFollow
+       )
+{
+    ...
+}
+```
+初始化的时候就照着上面的注释填写就行了，实际上在你输入代码的时候，如果你的IDE是Visual studio，它会给你提示对应位置要输入什么东西。
+```
+                obj.SetBullet(
+                    "DemoBullet",
+                    "CupCake",
+                    40,
+                    Resources.Load<Sprite>("Sprites/Bullet/CupCake"),
+                    Vector2.zero,
+                    1,
+                    Vector2.zero,
+                    new Vector3(0, -3.35f),
+                    BattleControl.BulletColor.white,
+                    SpriteMaskInteraction.VisibleInsideMask
+                    );
+```
 
 ### 场景布置
 
