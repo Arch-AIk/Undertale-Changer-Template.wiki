@@ -379,6 +379,39 @@ case "Select":
 
 ### 存档事件
 
+存档事件相当容易编写——因为我已经提前做好了一个预制体。
+
+在Assets\Prefabs下，你会发现一个叫做Save的预制体，它就是了。把它拖到场景里面去。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/92201e87-d10e-4b6f-b163-9b878ac0e531)
+
+注意被我框住的部分，这就是让这个物体触发后可以出现保存窗口的选项。
+
+接着我们继续在对应的文本里面输入：
+
+```
+Save\<image=-1><fx=0>* (The save filling you<enter>< >< >with <gradient="White to Red - UTC">determination</gradient>.);
+```
+
+效果如下。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/810de2a8-280f-467d-835d-19ecdd09aaac)
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/4961a8f8-9c9d-4b71-af89-3fd9e0b796b2)
+
+但存储后，房间的名称显示为null——不然呢？你还没有输入房间名称！
+
+在LanguagePacks\US\UI\Setting.txt里面加上Example-Study\Study Scene;
+
+这下好了！
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/81f6f099-70de-4834-af43-ee421337dd22)
+
+按下V键退回菜单，仍然可以看到！
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/c9595ec9-8ee4-45c3-b6ad-06f481d6b5a9)
+
+_Tip:\<gradient="White to Red - UTC"\>使用了TMP的渐变富文本。你也可以在Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets里面添加你的自定义渐变颜色并使用富文本调用它。_
 ***
 
 ### 杂项脚本简介
