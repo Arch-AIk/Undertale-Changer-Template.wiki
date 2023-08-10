@@ -169,7 +169,7 @@ _这是一个地图内场景，当然了。_
 
 这里的代码是负责加载语言包的，而每个地图内场景都有一个对应的txt文件，用于存储该场景内的所有数据（对话等）。
 
-我们的解决方案也很简单，顺着**内置语言包**路径（Assets\Resources\TextAssets\LanguagePacks）找到你目前在使用的语言包，然后在里面的“Overworld”文件夹里，你看到的都是与项目内场景同名的txt文件。
+我们的解决方案也很简单，顺着**内置语言包**路径（Assets/Resources/TextAssets/LanguagePacks）找到你目前在使用的语言包，然后在里面的“Overworld”文件夹里，你看到的都是与项目内场景同名的txt文件。
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/15a1e9c1-cc66-49a3-99e8-bc4fa128d857)
 
@@ -227,7 +227,7 @@ MainCamera里面的CameraFollowPlayer就是设置摄像机跟随用的，可以�
 
 我们只需要在调查的时候能弹出一些字来就好。例如什么“* 这是一个破墙”之类的。但首先，咱还没有把调查需要的文本写进去。
 
-还记得之前提过的**内置语言包**路径（Assets\Resources\TextAssets\LanguagePacks）么？找到你之前创建的txt文件。
+还记得之前提过的**内置语言包**路径（Assets/Resources/TextAssets/LanguagePacks）么？找到你之前创建的txt文件。
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/c0412aff-5d3b-44f0-8504-815b99edb70d)
 
@@ -253,7 +253,46 @@ MainCamera里面的CameraFollowPlayer就是设置摄像机跟随用的，可以�
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/08842391-3fac-4b6f-be1a-e198851b28a7)
 
+好了，接下来，我们需要一个离开场景的物体。
 
+我们微调一下场景，弄一个出口。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/fafb4d3f-fc66-4300-9b94-0c23bc2141ce)
+
+这里要设置为触发器。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/101eca3b-1e85-4bdb-a675-e07b2d942fbc)
+
+在OverworldObjTrigger里面设置如下。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/9c8da2b8-3be4-4c7d-9cd4-dc74b26e22eb)
+
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/37cb20f2-af31-4545-86fa-acc0e6658f6e)
+
+勾选ChangeScene后，检测到玩家就会切换场景。
+
+勾选BanMusic后，音乐会渐出。
+
+SceneName就是切换场景的目的地。
+
+NewPlayerPos便是切换到新场景后玩家的坐标。
+
+现在让我们进游戏测试一下！
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/0e2af212-f461-4915-a5dd-1cf7b65c53b7)
+
+可以看到我们成功来到了另一个场景。
+
+我们的事件就讲到这儿了，至于OverworldObjTrigger里面的其他选项，例如摄像机移动等，可以去看看Example-Corridor里面怎么设置的。
+
+_Tips:如果你这时停止运行，然后再运行，你会发现玩家的位置移动了。_
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/410adbb6-8990-4cd6-a349-bd9218c24f3e)
+
+_这是因为玩家在切换场景时，目的地的坐标会存储在Assets/Resources/OverworldControl的下面这个位置，在加载场景时会把玩家放在这个坐标上。_
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/34985dc9-2a75-4acb-be87-ff078101504c)
 
 ***
 
