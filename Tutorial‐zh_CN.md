@@ -233,7 +233,7 @@ MainCamera里面的CameraFollowPlayer就是设置摄像机跟随用的，可以�
 
 我们到里面去进行编辑。你可以参考Example-Corridor内的注释。
 
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/85c933c3-d0d5-42ba-981a-8afca836fb99)
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/de74b146-164a-44d3-a501-923d6412903c)
 
 如果你懒得看注释，那我简单解释一下。斜杠前面的是OverworldObjTrigger的检测文本，后面就是具体的文本内容。
 
@@ -244,6 +244,15 @@ MainCamera里面的CameraFollowPlayer就是设置摄像机跟随用的，可以�
 <fx=0>是打字的音效。存储在Assets/Resources/AudioControl的FxClipType内。
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8d1e8320-2ed6-4fc1-858c-efb79ea866d6)
+
+别忘了在OverworldObjTrigger里面写上对应的检测文本。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/6fceb67f-746d-4c80-ba9f-76e61d82e28a)
+
+我们走到墙那里去调查，然后字就出来嘞！
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/08842391-3fac-4b6f-be1a-e198851b28a7)
+
 
 
 ***
