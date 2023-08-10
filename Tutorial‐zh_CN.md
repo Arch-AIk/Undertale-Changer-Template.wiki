@@ -452,24 +452,33 @@ _我希望你不是直接跳过来看的，哈。_
 
 我们打开UIBattleText.txt，翻到下面。
 
+下面这块是回合的旁白文本，数字序号为回合数。
 ```
 Round\0\* Round 0.;
 Round\0\* Another version of Round 0<stop>.<stop>.<stop>.<stop>.<stop>.<stop>.<stop>;
 Round\1\* Welcome to Round 1<stop>.<stop>.<stop>.<enter>* Of course.;
-
 ```
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3c3b77f0-37b4-44a3-8ccd-d49937ad6f0a)
+
+下面这块是怪物的ACT选项，NPC1 / NPC2是怪物名称，接着是选项的具体文字，然后是选择后的内容。
 ```
 Act\NPC1\Check\* <getEnemiesName> <stop>-<stop> ATK<stop> <getEnemiesATK><stop> DEF<stop> <getEnemiesDEF><stop><enter>* What's this?;
 Act\NPC1\Pet\* You pet <getEnemiesName>.<stop><enter>* It makes a sound like "ow.";
 Act\NPC1\Glare\* You glare at it fiercely.<stop><enter>* When you gaze into the abyss<stop>.<stop>.<stop>.;
 Act\NPC1\Ignore\* You don't look at it.<stop>.<stop>.<stop><enter>< >< >Probably.<stop>.<stop>.;
-```
-```
+
 Act\NPC2\Check\* <getEnemiesName> <stop>-<stop> ATK<stop> <getEnemiesATK><stop> DEF<stop> <getEnemiesDEF><stop><enter>* What's this again?;
 Act\NPC2\Compliment\* You compliment <getEnemiesName> on its<enter>< >< >unique appearance.<stop><enter>* <getEnemiesName> looks very puzzled.;
 Act\NPC2\Hug\* You pick up <getEnemiesName>.<stop><enter>* <getEnemiesName> seems startled.<stop>.<stop>.<stop><passText>* But it feels happy.;
 Act\NPC2\Grin\* You let out an evil grin.<stop><enter>* <getEnemiesName> can't figure out<enter>< >< >what you're doing.;
 ```
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/4a5ebdf6-7233-43f0-96c9-76b04cf8ec9e)
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/98d7aae5-12f2-420d-90f4-6a4f74d01973)
+
+下面这块是怪物的Mercy选项，和ACT类似。
 ```
 Mercy\NPC1\Spare\Null;
 Mercy\NPC1\Flee\* You can't run away.;
@@ -478,6 +487,9 @@ Mercy\NPC2\Flee\* You can't run away.;
 Mercy\NPC2\Let It Go\* You wish.;
 ```
 
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/fd1d8a71-04f7-45b5-8ef7-5b3509a260c2)
+
+对照着修改就好。
 ***
 
 ### 敌方回合
