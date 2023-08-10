@@ -490,6 +490,72 @@ Mercy\NPC2\Let It Go\* You wish.;
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/fd1d8a71-04f7-45b5-8ef7-5b3509a260c2)
 
 对照着修改就好。
+
+怎么让这些选项触发后执行代码呢？
+打开SelectUIController，切到440行左右的位置，其中内容如下。
+
+```
+                        switch (selectSon)//在这里写ACT的相关触发代码
+                            {
+                                case 0://怪物0
+                                    switch (selectGrandSon)//选项
+                                    {
+                                        case 1:
+
+                                            break;
+                                        case 2:
+
+                                            Debug.Log(1);
+                                            AudioController.instance.GetFx(3, MainControl.instance.AudioControl.fxClipBattle);
+
+                                            break;
+                                        case 3:
+
+                                            break;
+                                        case 4:
+
+                                            break;
+                                    }
+                                    break;
+                                case 1://怪物1
+                                    switch (selectGrandSon)//选项
+                                    {
+                                        case 1:
+
+                                            break;
+                                        case 2:
+
+                                            break;
+                                        case 3:
+
+                                            break;
+                                        case 4:
+
+                                            break;
+                                    }
+                                    break;
+                                case 2://怪物2
+                                    switch (selectGrandSon)//选项
+                                    {
+                                        case 1:
+
+                                            break;
+                                        case 2:
+
+                                            break;
+                                        case 3:
+
+                                            break;
+                                        case 4:
+
+                                            break;
+                                    }
+                                    break;
+                            }
+```
+
+在对应位置加代码就行了。例如代码中内置的，在选择怪物0的第1个选项时会播放一个音效。
+
 ***
 
 ### 敌方回合
