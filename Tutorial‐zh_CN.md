@@ -627,10 +627,27 @@ var obj = objectPools[0].GetFromPool().GetComponent<BulletController>();
                     );
 ```
 
-### 场景布置
+上面这个初始化的方法用人话翻译就是：
+初始化一个弹幕，它的物体名称叫做DemoBullet，种类叫做CupCake，放在图层40，加载了"Sprites/Bullet/CupCake"位置的图片作为显示图，判定箱与sprite大小一致，伤害为1，判定箱没有偏移，起始坐标为(0, -3.35)，弹幕属性颜色为白色，显示在战斗框遮罩内。
+
+然后你想怎么耍它都可以！我在场景中使用了DoTween组件来控制弹幕（和设置等等地方）的动画，建议你去[他们官网](http://dotween.demigiant.com/)看看文档。
+
+类似这样的代码就能让它在两秒内边飞上天飞下来边转360度，简简单单，前提是你得搞明白DoTween组件，咱全靠它呢。
+```
+obj.transform.DOMoveY(0, 1).SetEase(Ease.OutSine).SetLoops(2, LoopType.Yoyo);
+obj.transform.DORotate(new Vector3(0, 0, 360), 2,RotateMode.WorldAxisAdd).SetEase(Ease.InOutSine);
+```
+
+顺带一提，如果你没找到上述这些示例代码，它们都放在了IEnumerator<float> _RoundNest(Nest nest)内。
+
+这个协程是用来做嵌套弹幕用的，但如果你乐意，你可以在_RoundExecute里面搞个case 100000然后写嵌套弹幕，效果一样（但这不是有病么）。
 
 ***
+### 场景布置
 
+你应该很早就注意到战斗场景里面有两个摄像机。
+
+***
 ### 杂项脚本简介
 
 ## 杂项场景
