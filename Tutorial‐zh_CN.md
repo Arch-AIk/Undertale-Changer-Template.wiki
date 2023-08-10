@@ -414,7 +414,7 @@ Save\<image=-1><fx=0>* (The save filling you<enter>< >< >with <gradient="White t
 _Tip:\<gradient="White to Red - UTC"\>使用了TMP的渐变富文本。你也可以在Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets里面添加你的自定义渐变颜色并使用富文本调用它。_
 ***
 
-### 杂项脚本简介
+### 全部脚本简介
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/e1710671-c21c-4658-bc10-b89b30b6c884)
 
@@ -683,7 +683,9 @@ objectPools[0].ReturnPool(obj.gameObject);
 _Tips：理论上来说，你完全可以在我模板的基础上，试着把Overworld场景，或者整个模板……搞成3D的……或者2.5D。如果你有这能力，蛤？_
 
 ***
-### 杂项脚本简介
+### 全部脚本简介
+
+
 
 ## 杂项场景
 ### 故事场景（Story）
