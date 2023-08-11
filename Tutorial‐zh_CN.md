@@ -572,7 +572,7 @@ Mercy\NPC2\Let It Go\* You wish.;
 
 在战斗场景的MainControlSummon上额外挂着一个TurnController，这就是回合的管理器，我们在这里面写敌方回合的弹幕。
 
-我们在里面会看到一个IEnumerator叫_TurnExecute。你会注意到这个IEnumerator接着一个<float>。这是因为我在项目中使用了[More Effective Coroutines \[FREE\]](https://assetstore.unity.com/packages/p/more-effective-coroutines-free-54975)，以此使协程可以暂停。你可以在[这里](http://trinary.tech/category/mec/)查看它的相关文档。
+我们在里面会看到一个IEnumerator叫_TurnExecute。你会注意到这个IEnumerator接着一个\<float\>。这是因为我在项目中使用了[More Effective Coroutines \[FREE\]](https://assetstore.unity.com/packages/p/more-effective-coroutines-free-54975)，以此使协程可以暂停。你可以在[这里](http://trinary.tech/category/mec/)查看它的相关文档。
 
 模板内已经有一个示例回合了，我在这就简单废话几句吧。
 
