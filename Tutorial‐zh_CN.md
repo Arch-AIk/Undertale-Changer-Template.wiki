@@ -416,6 +416,8 @@ _Tip:\<gradient="White to Red - UTC"\>使用了TMP的渐变富文本。你也可
 
 ### 全部脚本简介
 
+此处列出Overworld相关的全部脚本，用于修改模板源码的参考。
+
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/e1710671-c21c-4658-bc10-b89b30b6c884)
 
 **BackpackBehaviour**：Overworld背包系统的管理器
@@ -788,6 +790,8 @@ _Tips：理论上来说，你完全可以在我模板的基础上，试着把Ove
 可以看到，异形战斗框和弹幕遮罩都正常运行。
 ***
 ### 全部脚本简介
+
+此处列出战斗内相关的全部脚本，用于修改模板源码的参考。
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8cc9a2b1-6de1-454c-b3a0-fbd118aa7ab6)
 
