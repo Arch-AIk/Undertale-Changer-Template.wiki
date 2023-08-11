@@ -765,8 +765,6 @@ _Tips：理论上来说，你完全可以在我模板的基础上，试着把Ove
 
 再叠加一层就好了。
 
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/d120a968-096d-47c0-a640-70711082fc2e)
-
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/d6d1da75-f455-4bd7-92c4-e8cfe8aa484a)
 
 保存，切回DrawPolygonFull，把该连上的连上。
