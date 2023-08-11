@@ -759,7 +759,7 @@ _Tips：理论上来说，你完全可以在我模板的基础上，试着把Ove
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8af021c5-8b43-418f-97a5-28c8d64fbe02)
 
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/bde5b2a4-127b-4fe8-afd2-5c2e1977f3cc)
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/f4c79d5a-9b14-4208-bb6b-dbe2b3ff790a)
 
 里面的结构显而易见，就像AddSuperposition的含义一样，把一堆Add叠加在了一起而已。
 
@@ -767,23 +767,23 @@ _Tips：理论上来说，你完全可以在我模板的基础上，试着把Ove
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/d120a968-096d-47c0-a640-70711082fc2e)
 
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/d6d1da75-f455-4bd7-92c4-e8cfe8aa484a)
+
 保存，切回DrawPolygonFull，把该连上的连上。
 
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/ce7088e3-b681-4c81-a17b-81fa97e0b566)
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/de173962-d07a-400b-9677-5c566ef89d47)
 
 保存，回到DrawPolygon，然后老样子，加一个Point4，然后连上，完事儿！
 
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8cb06a75-686c-4080-a195-39e77648f56c)
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/12e004dd-ccff-47a3-9956-7f8cfe390fcc)
 
 记得保存！
 
 但这还没完，因为你只改好了战斗框的Shader，弹幕遮罩的Shader还没改。我们打开SpriteBattleMask这个shader。它位于Assets/Shaders/Sprites下。
 
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/c02dab7c-8891-413e-a750-bd15575b726b)
+同样的，加一个点，连上，完事。
 
-加一个点，连上，完事。
-
-运行游戏看看。
+运行游戏看看吧。
 ***
 ### 全部脚本简介
 
