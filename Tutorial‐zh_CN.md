@@ -480,6 +480,12 @@ Act\NPC2\Grin\* You let out an evil grin.<stop><enter>* <getEnemiesName> can't f
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/98d7aae5-12f2-420d-90f4-6a4f74d01973)
 
+怪物名称通过储存在BattleControl中的预制体检测。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/6f58330e-01db-4adf-9a04-8455cecaea0d)
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/d49ecd7d-be84-414e-9092-ace1140431f1)
+
 下面这块是怪物的Mercy选项，和ACT类似。
 ```
 Mercy\NPC1\Spare\Null;
