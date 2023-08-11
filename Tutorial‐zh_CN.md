@@ -450,15 +450,15 @@ _我希望你不是直接跳过来看的，哈。_
 ### 我方回合
 上文提到的LanguagePacks文件夹中就有一个单独的文件夹叫Battle。
 
-里面有一个文本叫UIBattleText.txt，另外的Round文件夹里面存的都是回合里的敌人对话，这个我们待会再说。
+里面有一个文本叫UIBattleText.txt，另外的Turn文件夹里面存的都是回合里的敌人对话，这个我们待会再说。
 
 我们打开UIBattleText.txt，翻到下面。
 
 下面这块是回合的旁白文本，数字序号为回合数。
 ```
-Round\0\* Round 0.;
-Round\0\* Another version of Round 0<stop>.<stop>.<stop>.<stop>.<stop>.<stop>.<stop>;
-Round\1\* Welcome to Round 1<stop>.<stop>.<stop>.<enter>* Of course.;
+Turn\0\* Turn 0.;
+Turn\0\* Another version of Turn 0<stop>.<stop>.<stop>.<stop>.<stop>.<stop>.<stop>;
+Turn\1\* Welcome to Turn 1<stop>.<stop>.<stop>.<enter>* Of course.;
 ```
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3c3b77f0-37b4-44a3-8ccd-d49937ad6f0a)
@@ -568,9 +568,9 @@ Mercy\NPC2\Let It Go\* You wish.;
 
 ### 敌方回合
 
-在战斗场景的MainControlSummon上额外挂着一个RoundController，这就是回合的管理器，我们在这里面写敌方回合的弹幕。
+在战斗场景的MainControlSummon上额外挂着一个TurnController，这就是回合的管理器，我们在这里面写敌方回合的弹幕。
 
-我们在里面会看到一个IEnumerator叫_RoundExecute。你会注意到这个IEnumerator接着一个<float>。这是因为我在项目中使用了[More Effective Coroutines \[FREE\]](https://assetstore.unity.com/packages/p/more-effective-coroutines-free-54975)，以此使协程可以暂停。你可以在[这里](http://trinary.tech/category/mec/)查看它的相关文档。
+我们在里面会看到一个IEnumerator叫_TurnExecute。你会注意到这个IEnumerator接着一个<float>。这是因为我在项目中使用了[More Effective Coroutines \[FREE\]](https://assetstore.unity.com/packages/p/more-effective-coroutines-free-54975)，以此使协程可以暂停。你可以在[这里](http://trinary.tech/category/mec/)查看它的相关文档。
 
 模板内已经有一个示例回合了，我在这就简单废话几句吧。
 
@@ -644,9 +644,9 @@ obj.transform.DOMoveY(0, 1).SetEase(Ease.OutSine).SetLoops(2, LoopType.Yoyo);
 obj.transform.DORotate(new Vector3(0, 0, 360), 2,RotateMode.WorldAxisAdd).SetEase(Ease.InOutSine);
 ```
 
-顺带一提，如果你没找到上述这些示例代码，它们都放在了IEnumerator<float> _RoundNest(Nest nest)内。
+顺带一提，如果你没找到上述这些示例代码，它们都放在了IEnumerator<float> _TurnNest(Nest nest)内。
 
-这个协程是用来做嵌套弹幕用的，但如果你乐意，你可以在_RoundExecute里面搞个case 100000然后写嵌套弹幕，效果一样（但这不是有病么）。
+这个协程是用来做嵌套弹幕用的，但如果你乐意，你可以在_TurnExecute里面搞个case 100000然后写嵌套弹幕，效果一样（但这不是有病么）。
 
 最后，一定要记得及时回收弹幕！
 ```
