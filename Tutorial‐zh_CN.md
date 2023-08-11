@@ -782,6 +782,10 @@ _Tips：理论上来说，你完全可以在我模板的基础上，试着把Ove
 同样的，加一个点，连上，完事。
 
 运行游戏看看吧。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/fcc2a50c-ba4b-49d3-b966-df59f910f089)
+
+可以看到，异形战斗框和弹幕遮罩都正常运行。
 ***
 ### 全部脚本简介
 
