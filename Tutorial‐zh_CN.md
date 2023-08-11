@@ -712,7 +712,7 @@ _Tips：理论上来说，你完全可以在我模板的基础上，试着把Ove
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/23c39855-4e71-4bee-bad1-007846e96116)
 
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/95ed0db5-445b-4d83-b6b5-890f9c594bdb)
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/288e94fe-5022-4000-8be6-481a6d2e47a1)
 
 然后，还记得我们说过战斗框的黑色部分以及弹幕的遮罩部分使用了Shader绘制么？因此我们需要小小的修改一下shader，这并不难，照着下文做就行。
 
