@@ -28,11 +28,11 @@
 
 **Undertale Changer Template真的不是你最好的选择。**
 
-Undertale Changer Template没有上述的那些模板/引擎成熟，大概也没它们好用。
+* Undertale Changer Template没有上述的那些模板/引擎成熟，大概也没它们好用。
 
-Undertale Changer Template所制作的游戏内存占用更大。（虽然但是，我确实是一点内存优化也没做）
+* Undertale Changer Template所制作的游戏内存占用更大。（虽然但是，我确实是一点内存优化也没做）
 
-Undertale Changer Template的开发模式也许和上述模板/引擎很不一样（虽然但是，我没用过那些引擎，我也不清楚），这意味着你可能需要一段时间学习。
+* Undertale Changer Template的开发模式也许和上述模板/引擎很不一样（虽然但是，我没用过那些引擎，我也不清楚），这意味着你可能需要一段时间学习。
 
 等等……
 
@@ -687,10 +687,107 @@ objectPools[0].ReturnPool(obj.gameObject);
 在3D Camera的范围内随意布置你的场景吧。
 
 _Tips：理论上来说，你完全可以在我模板的基础上，试着把Overworld场景，或者整个模板……搞成3D的……或者2.5D。如果你有这能力，蛤？_
+***
+### 多边形战斗框
 
+战斗框就是战斗场景内的MainFrame，你会发现它下面有很多子物体。四个Point便是绘制战斗框的四个点，而Back绘制战斗框的黑色部分。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/cc23d125-a3c3-4f97-862e-056c82aea3cb)
+
+我们移动其中一个点，战斗框便会进行变形。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8bf444f0-31ef-43e0-8328-e5c5650c0ee9)
+
+战斗框的边框使用LineRenderer绘制，而战斗框的黑色部分（以及弹幕的遮罩部分）都使用了shader绘制。
+
+我们如果想要一个加更多点的战斗框，如下操作。
+
+以五边形（五个顶点）的战斗框为例。
+
+首先，在MainFrame的DrawFrameController上，更改顶点数为5。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/1a929d6e-290e-407e-a156-3e60d96a79e3)
+
+然后加一个子物体Point4，你可以直接复制上面的Point。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/23c39855-4e71-4bee-bad1-007846e96116)
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/95ed0db5-445b-4d83-b6b5-890f9c594bdb)
+
+然后，还记得我们说过战斗框的黑色部分以及弹幕的遮罩部分使用了Shader绘制么？因此我们需要小小的修改一下shader，这并不难，照着下文做就行。
+
+在Back中点编辑，以此编辑DrawPolygon这个Shader，或者在Assets/Shaders/Sprites里找到DrawPolygon双击打开。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/d41315ec-4073-49cb-a9d5-0ec735ae7092)
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/e64e3965-c944-413f-b975-0e2762cb4bf9)
+
+双击DrawPolygonFull打开这个Sub-graph。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8f35cf0b-7fcc-433d-8637-4d0c5cd8091e)
+
+这个Sub-graph里面放着四个DrawPolygon——这同样是一个Sub-graph。不管怎样，让我们观察一下这四个DrawPolygon传入数据的规律。
+
+显而易见。我们从上往下数，传入的点的编号为：
+
+* 3 , 0;
+* 0 , 1;
+* 1 , 2;
+* 2 , 3.
+
+我们以此类推就好了，首先在左侧加一个Point4，类型为Vector2。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/425216d7-09ce-4ed9-b927-30b54213f095)
+
+下面加上这个。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/9a1914d3-381a-424c-8761-7d4c8f51d207)
+
+最上面改成这个。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/f2daf4fb-bd1d-48ad-b50b-f80307814700)
+
+这样，传入的编号从上到下就是
+
+* 4 , 0;
+* 0 , 1;
+* 1 , 2;
+* 2 , 3;
+* 3 , 4.
+
+但新加的这个3 , 4的这个DrawPolygon没有地方连了，我们看右边的这个AddSuperposition，它同样是一个Sub-graph。双击点开它。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8af021c5-8b43-418f-97a5-28c8d64fbe02)
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/bde5b2a4-127b-4fe8-afd2-5c2e1977f3cc)
+
+里面的结构显而易见，就像AddSuperposition的含义一样，把一堆Add叠加在了一起而已。
+
+再叠加一层就好了。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/d120a968-096d-47c0-a640-70711082fc2e)
+
+保存，切回DrawPolygonFull，把该连上的连上。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/ce7088e3-b681-4c81-a17b-81fa97e0b566)
+
+保存，回到DrawPolygon，然后老样子，加一个Point4，然后连上，完事儿！
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8cb06a75-686c-4080-a195-39e77648f56c)
+
+记得保存！
+
+但这还没完，因为你只改好了战斗框的Shader，弹幕遮罩的Shader还没改。我们打开SpriteBattleMask这个shader。它位于Assets/Shaders/Sprites下。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/c02dab7c-8891-413e-a750-bd15575b726b)
+
+加一个点，连上，完事。
+
+运行游戏看看。
 ***
 ### 全部脚本简介
 
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8cc9a2b1-6de1-454c-b3a0-fbd118aa7ab6)
 
 
 ## 杂项场景
