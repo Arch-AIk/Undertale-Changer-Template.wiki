@@ -794,8 +794,21 @@ _Tips：理论上来说，你完全可以在我模板的基础上，试着把Ove
 此处列出战斗内相关的全部脚本，用于修改模板源码的参考。
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8cc9a2b1-6de1-454c-b3a0-fbd118aa7ab6)
-
-
+**BattlePlayerController**：控制战斗内玩家的相关属性
+**CameraShake**：摄像机摇晃脚本
+**DialogBubbleBehaviour**：敌人对话气泡控制
+**EnemiesController**：怪物控制脚本
+**BoardController**：挡板控制器
+**BulletController**：弹幕控制器
+**EnemiesHpLineController**：敌人血条控制器
+**BulletShaderController**：弹幕Shader控制器（包括弹幕遮罩）
+**GameoverController**：Gameover控制器
+**ItemSelectController**：物品选择控制器
+**SelectUIController**： 战斗内UI控制器，同时负责玩家回合的控制
+**SpriteSplitController**：启用该脚本后怪物立马变成灰
+**SpriteSplitFly**：配合SpriteSplitController。控制单个像素的移动轨迹
+**TargetController**：控制Target（fight里面的靶子）
+**TurnController**：回合控制器+弹幕对象池
 ## 杂项场景
 ### 故事场景（Story）
 
