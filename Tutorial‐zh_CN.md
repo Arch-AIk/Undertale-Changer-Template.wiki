@@ -829,6 +829,19 @@ _Tips：理论上来说，你完全可以在我模板的基础上，试着把Ove
 
 ### 故事场景（Story）
 
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3dfd62e4-48b9-400e-9603-03b58d6f09e9)
+
+这个场景对应原作刚启动游戏时看到的讲故事场景。
+
+场景布置非常简单，而主要控制这个场景内容的是Story物体下的StorySceneController。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/c7409f3e-4d2e-4fcb-8bb0-ecfa75aab8a9)
+
+编辑这个场景的方式如下：
+
+在Pics里面设置
+
+
 
 ***
 
