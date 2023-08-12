@@ -839,9 +839,28 @@ _Tips：理论上来说，你完全可以在我模板的基础上，试着把Ove
 
 编辑这个场景的方式如下：
 
-在Pics里面设置
+在Pics里面设置显示的背景图。
 
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/1749cc10-7104-4cb2-992d-97b21cf416db)
 
+在语言包的Overworld/Story.txt里面进行编辑。默认文本如下：
+
+```
+Text\<changeX><fx=1>Because it's there.
+<passText=2.5><fx=-1> 
+<storyFade=6> 
+<passText=1><changeX><fx=1>Indeed, it is.
+<passText=2.5>  
+<storyExit>
+;
+```
+每一句前的<changeX>使打字机无法用X键跳过。
+
+<passText=x>x秒后跳字，若要之后没有任何文字，输< >。
+<storyFade=x>渐出然后渐入到第X张图。具体ID内置在游戏内。负数为渐入到没有图
+<storyMove=(x,y,z)>移动图片到某位置，z轴填移动时间，负数会取绝对值。
+<storyMaskT><storyMaskF>开/关背景遮罩（用于背景图移动时只显示一个区域）
+<storyExit>渐出结束并退出到Start。
 
 ***
 
@@ -849,9 +868,33 @@ _Tips：理论上来说，你完全可以在我模板的基础上，试着把Ove
 
 ***
 
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/ef468a10-55c8-4519-aafe-60c2a5109935)
+
+对应原作的标题。
+
+这个场景内默认包含一个标题和一个提示文本。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/36b977f0-05ab-49b0-a1f7-d1ce83cce9dc)
+
+你如果想要它只显示标题，直接改代码就行，里面写的很简单我觉得我不用多讲。
+
+另外，虽然我在场景里面使用了图片显示标题（因为我的标题图片很显然的经过处理，并不是直接输入的文本），如果你想使用类似原作标题那样的标题，你可以直接使用模板内包含的MONSTERFRIENDBACK与MONSTERFRIENDFORE。（UT-MSB，UT-MSF）
+
+如下。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/9cb7af1a-dd47-4e37-9ec6-78fc4b45b1ba)
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/1962ade1-bb01-4273-9b9a-866f96ae25ec)
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/0a528b54-bd29-46e6-a3f6-289f3ccdce5f)
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8bc044f7-8cdc-4c87-aa5d-b68212714aa0)
+
+
 ### 菜单场景（Menu）
 
 ***
+
 
 ### 重命名场景（Rename）
 
