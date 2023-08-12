@@ -895,8 +895,18 @@ Text\<changeX><fx=1>Because it's there.
 
 ***
 
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/df820a36-e750-4394-a279-5472c8d6ce84)
+
+该场景由MenuController控制。
+相关文本在语言包的同名txt中更改。
 
 ### 重命名场景（Rename）
+
+![@HO~QDSDT2XGH(({X1F_B5J](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/b07575f6-4c4c-4cb5-b4d3-65c16f86a4d6)
+
+该场景由RenameController控制。
+相关文本在语言包的同名txt中更改。
+
 
 ## 全局设置（施工中）
 **如果你对修改全局框架的需求不大，或者单纯就是看不下去下文，可以以后再看，下文属于比较进阶的内容。**
