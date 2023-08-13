@@ -6,7 +6,7 @@
 
 Undertale Changer Template是一個基於Unity引擎的，用來製作Undertale同人遊戲的模板。
 
-如果你想詳細瞭解此模板如何使用，可以在瀏覽完此頁面後，點擊此處進入教程。
+如果你想詳細瞭解此模板如何使用，可以在瀏覽完此頁面後，點擊[此處](https://github.com/Bli-AIk/Undertale-Changer-Template/wiki/Tutorial%E2%80%90zh_HK)進入教程。
 
 ## 安裝
 在安裝前，如果您從未使用過Unity引擎，建議先去查詢相關教程並安裝好[Unity Hub與Unity編輯器](https://unity.cn/releases)，然後進行安裝。
