@@ -1184,8 +1184,6 @@ AudioController是控制音频系统的脚本（注意不要和AudioControl混�
 
 ### 设置系统
 
-***
-
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/6729acac-eb49-4e0a-af0f-6169ed2cb892)
 
 CanvasController负责包含设置系统在内的对UI的控制，包含设置系统的相关内容。
