@@ -1186,8 +1186,38 @@ AudioController是控制音频系统的脚本（注意不要和AudioControl混�
 
 ***
 
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/6729acac-eb49-4e0a-af0f-6169ed2cb892)
+
+CanvasController负责包含设置系统在内的对UI的控制，包含设置系统的相关内容。
+
+***
+
 ### 存档系统
 
 ***
 
+SaveController负责将PlayerControl中的数据存储为json与读取数据。
+
+存档储存在根目录下的Data文件夹，若文件夹不存在会创建一个。
+
+模板内同时使用了PlayerPrefs存储设置内相关的一些数据。如下。
+```
+PlayerPrefs.SetInt("languagePack", MainControl.instance.languagePack);
+PlayerPrefs.SetInt("dataNum", MainControl.instance.dataNum);
+PlayerPrefs.SetInt("hdResolution", Convert.ToInt32(MainControl.instance.OverworldControl.hdResolution));
+PlayerPrefs.SetInt("noSFX", Convert.ToInt32(MainControl.instance.OverworldControl.noSFX));
+PlayerPrefs.SetInt("vsyncMode", Convert.ToInt32(MainControl.instance.OverworldControl.vsyncMode));
+```
+
+***
+
 ### 多语言
+
+语言包在MainControl内进行加载。
+
+内置语言包储存在Assets\Resources\TextAssets下。
+
+外置语言包储存在Assets\LanguagePacks下。
+
+## 导出时的注意事项
+
