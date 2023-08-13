@@ -928,7 +928,7 @@ Text\<changeX><fx=1>Because it's there.
 同样的，有个印象就行，我们会在对应的地方详细讲解它们。
 
 ***
-
+### 总控
 现在，我们要开始讲解整个项目中最重要的脚本，**MainControl**。
 
 MainControl是干啥的？上面的这些xxxControl，都需要通过MainControl来获取，并且MainControl还负责对一些其余数据和语言包的导入。
