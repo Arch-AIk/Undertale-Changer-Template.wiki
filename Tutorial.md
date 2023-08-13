@@ -738,6 +738,45 @@ Remember to save your changes.
 Run the game to see the results.
 
 You should now have a battle box with a pentagonal shape, and both the polygon battle box and the bullet mask should work correctly.
+
+*** 
+
+### Overview of All Scripts
+
+Here's a list of all the scripts related to battles, provided as a reference for modifying the template source code.
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8cc9a2b1-6de1-454c-b3a0-fbd118aa7ab6)
+
+**BattlePlayerController**: Controls the properties of the player during battles.
+
+**CameraShake**: Script for camera shaking effects.
+
+**DialogBubbleBehaviour**: Controls the dialogue bubbles for enemies.
+
+**EnemiesController**: Script for controlling monsters.
+
+**BoardController**: Controller for barriers.
+
+**BulletController**: Controller for bullets (projectiles).
+
+**EnemiesHpLineController**: Controller for enemy health bars.
+
+**BulletShaderController**: Controller for bullet shaders (including bullet masks).
+
+**GameoverController**: Controller for game over events.
+
+**ItemSelectController**: Controller for item selection.
+
+**SelectUIController**: UI controller for battles, also responsible for controlling player turns.
+
+**SpriteSplitController**: When enabled, turns monsters immediately gray.
+
+**SpriteSplitFly**: Used in conjunction with SpriteSplitController. Controls the movement trajectory of individual pixels.
+
+**TargetController**: Controls the target (the bullseye in the "fight" section).
+
+**TurnController**: Controller for turns and bullet object pools.
+
 ## Miscellaneous Scenes
 
 ### Story Scene
