@@ -19,7 +19,7 @@ If you want to make a fan game of Undertale, there are so many ways to do it.
 
 * Or do you want to go further? [TML's UNDERTALE Engine](https://github.com/TML233/UndertaleEngine/) is built on the same game engine, GameMaker Studio, used to create the original Undertale, and it can replicate all the original Undertale features.
 
-* Are you still not satisfied? There are countless templates/engines based on GameMaker Studio, Godot, Clickteam Fusion, using languages like C++ or Python, and you can find numerous options with a quick search on GitHub or Game Jolt, right?
+* Are you still not satisfied? There are countless templates/engines based on GameMaker Studio, Godot, Clickteam Fusion, or using languages like C++, Python, and you can find numerous options with a quick search on GitHub or Game Jolt, right?
 
 * Do you really, truly need Undertale Changer Template?
 
