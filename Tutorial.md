@@ -407,6 +407,30 @@ Press the V key to return to the menu, and you can still see it!
 
 _Tip: `<gradient="White to Red - UTC">` uses TMP's gradient rich text. You can also add your custom gradient colors in "Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets" and use rich text to call it._
 
+### Overview of All Scripts
+
+Here is a list of all the scripts related to the Overworld, provided as a reference for modifying the template source code.
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/e1710671-c21c-4658-bc10-b89b30b6c884)
+
+**BackpackBehaviour**: Manager for the Overworld's backpack system.
+
+**CameraFollowPlayer**: Script for the Overworld camera to follow the player.
+
+**OverworldObjTrigger**: Trigger for Overworld objects.
+
+**OverworldTalkSelect**: Overworld option system.
+
+**PlayerBehaviour**: Script for controlling the player within scenes on the map.
+
+**SpriteChanger**: Changes the sprite in Overworld dialogues.
+
+**TalkUIPositionChanger**: Changes the position of the dialogue box UI.
+
+**TriggerChangeLayer**: Changes the layer of SpriteRenderer through triggers.
+
+**TriggerPlayerOut**: Used for Overworld objects with animators. Executes code/plays animations when the player enters/leaves.
+
 ## Battle Scene
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/5620320d-468f-4e10-898f-bbdf222b931a)
