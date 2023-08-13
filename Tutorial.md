@@ -407,6 +407,8 @@ Press the V key to return to the menu, and you can still see it!
 
 _Tip: `<gradient="White to Red - UTC">` uses TMP's gradient rich text. You can also add your custom gradient colors in "Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets" and use rich text to call it._
 
+***
+
 ### Overview of All Scripts
 
 Here is a list of all the scripts related to the Overworld, provided as a reference for modifying the template source code.
