@@ -872,9 +872,7 @@ Let's look at the scenes, and you'll notice that each scene contains a prefab ca
 
 As the name implies, this prefab is used to generate the main controller (MainControl) as well as the settings system (Canvas) and audio system (BGM Source). This is what we'll cover in this section.
 
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets
-
-/111052929/3ddea607-7a18-4d75-8704-17cbde12de2f)
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3ddea607-7a18-4d75-8704-17cbde12de2f)
 
 The generated main controller (MainControl), settings system (Canvas), and audio system (BGM Source) won't be destroyed when switching scenes.
 
@@ -984,9 +982,7 @@ public class ChromaticAberrationComponent : VolumeComponent, IPostProcessCompone
 
 After creating your post-processing script, you'll need to modify the "Universal Render Pipeline Asset_Renderer" file located in the root directory of Assets:
 
-![image](https
-
-://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3763e618-e9a1-47a9-b6b8-59f54268ee71)
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3763e618-e9a1-47a9-b6b8-59f54268ee71)
 
 This file contains the pre-existing post-processing effects, and you can add your effect by following the same format.
 ### Item System
