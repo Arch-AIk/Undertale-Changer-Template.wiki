@@ -1225,4 +1225,12 @@ PlayerPrefs.SetInt("vsyncMode", Convert.ToInt32(MainControl.instance.OverworldCo
 
 * 在导出完毕之后，要把工程根目录下的Assets\LanguagePacks整个文件夹复制，然后粘贴在导出后的Undertale Changer Template_Data文件夹内，不然游戏会报错。
 
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/e95ab8d9-db35-4310-bf95-af1eb83f3c31)
 
+享受你的游戏吧！
+
+## 尾声
+
+如果你对这个教程有任何建议和意见，可以联系我进行修改——你自己改也行。
+
+感谢你看到这里！希望你能做出一个完美的同人游戏！
