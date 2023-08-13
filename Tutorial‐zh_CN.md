@@ -1102,9 +1102,83 @@ public class ChromaticAberrationComponent : VolumeComponent,IPostProcessComponen
 
 ### 物品系统
 
+玩家的物品都存储在PlayerControl下的My Items里，你会发现这是一个int类型的List，里面写的都是数字，每一个数字编号对应一个物品。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/5d04e54c-6f6e-42c5-bf82-4d352693caca)
+
+其中，0为没有物品，1~10000的编号内都是食用品，10001~20000都是武器，20001~30000都是防具。
+
+这些物品的信息（运行时）储存在ItemControl内。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/b40f29d4-eb0e-4812-a1e3-0729a5d3ecc1)
+
+在食品中，第0个是食品的数据名称，第1个是食用完它之后会变成另一种什么食物（类似于原作的棒冰），第2个就是回复血量（可以是负数），以此类推。
+
+_数据名称是为了与语言包显示的名称相区别而存在的，例如你想加一个食物叫“巧克力”，它在不同语言有不同的叫法，但是数据名称只有一个（例如chocolate，或者choco，或者……cc？）。_
+
+而武器和盔甲更简单一些，第0个是数据名称，第1个是atk/def，以此类推。
+
+但你并不能在这里进行编辑，你应该能看到ItemControl最上面存储着一个txt文本“ItemData”。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/b242d1c9-de25-4c24-895d-709be6a6136c)
+
+我们打开这个txt文本。
+
+```
+baaaaaaaaaaaaaaaa\Foods\@bang\10;
+bang\Foods\@Null\5;
+
+pia1\Arms\1\null;
+pia2\Arms\999\null;
+
+
+tatata1\Armors\123\null;
+tatata2\Armors\456\null;
+```
+格式一目了然，你便可以在这添加新的物品了。
+
+当然，物品加入后需要和语言包匹配。在语言包下的UI/ItemText内进行编辑。
+
+```
+/* I T E M */
+Item\baaaaaaaaaaaaaaaa\Two servings\<autoFoodFull><enter>* Another test, ahhhhh<stop>.<stop>.<stop>.<passText>* But it went well.\<autoCheckFood><enter>* An indescribable gadget<stop>.<stop>.<stop>.<passText><color=yellow>* Oh, my God, the test was successful!!!\<autoLoseFood>;
+Item\bang\A serving of food\* You tasted the rest of this stuff.<stop><enter><autoFood>\<autoCheckFood><enter>* Still nameless<stop>.<stop>.<stop>.\<autoLoseFood>;
+
+Item\pia1\Broken t.knife\<autoArm>\<autoCheckArm>\<autoLoseArm>;
+Item\pia2\<color=yellow>Golden Sword PLUS</color>\<autoArm><enter>* Golden Legend This is.\<autoCheckArm><enter>* Um... wtf is that(\* <color=red>You just throw it away?<stop>?<stop>?</color>;
+
+
+Item\tatata1\T.P.S\<autoArmor>\<autoCheckArmor>\<autoLoseArmor>;
+Item\tatata2\Wearable sth\<autoArmor>\<autoCheckArmor>\<autoLoseArmor>;
+```
+
 ***
 
 ### 音频系统
+
+AudioController是控制音频系统的脚本（注意不要和AudioControl混淆），它放在MainControl生成的BGM Source上。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/0371e4db-8154-4592-8caf-25866c24d3cc)
+
+使用形如AudioController.instance.GetFx(0, MainControl.instance.AudioControl.fxClipBattle);的代码来播放音频。
+
+```
+  public void GetFx(int fxNum, List<AudioClip> list, float volume = 0.5f, float pitch = 1, AudioMixerGroup audioMixerGroup = null)
+    {
+        if (fxNum < 0)
+            return;
+        GameObject fx = GetFromPool();
+        fx.GetComponent<AudioSource>().volume = volume;
+        fx.GetComponent<AudioSource>().pitch = pitch;
+        fx.GetComponent<AudioSource>().outputAudioMixerGroup = audioMixerGroup;
+
+        fx.GetComponent<AudioPlayer>().Playing(list[fxNum]);
+    }
+```
+
+调用的音频存储在AudioControl内。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/9995add3-8153-4052-8ca2-99b61addc913)
 
 ***
 
