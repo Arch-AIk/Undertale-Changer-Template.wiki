@@ -1005,10 +1005,98 @@ typeWritter.TypeOpen("<color=red>text123</color>", false, 0, 0, textUI);
 ```
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/ba4a03cb-6e22-4805-80f6-c0bd97fa9606)
 
+***
 
 ### 后处理
 
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/5432288e-3c4e-42cd-a1ca-dd78d6ae488a)
+
+在原先Unity自带后处理的基础上，加上了自定义后处理的战斗场景。
+
+_我知道你在想什么。停。_
+
+模板内有四个新增的后处理。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8aee69ff-ef33-42d6-8814-f5d8b0cd38ee)
+
+Chromatic Aberration Component是一个简单的滚动色差分离效果。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/b5db0f80-1bc2-4870-bf17-5470944da08e)
+
+CRT Screen Component是一种类似于老式电视机的效果。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/2a7d5afc-36a4-4ce3-9155-a0600959780c)
+
+Glitch Art Component包含四种用于实现差错效果的选项，参考了[KinoGlitch](https://github.com/keijiro/KinoGlitch)。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/1d5ac6db-5b11-421b-9484-4f94cca3ba41)
+
+Stretch Post Component会拉伸游戏内的显示区域。我本想以这种方式制作16:9分辨率适配，但我发现拉伸后的显示区域看上去有点模糊。后来我用Viewport矩形解决了这个问题。简而言之，这个效果没啥用。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/199c0cd4-2aee-4a5a-96cc-acee4876a199)
+
+这几个后处理的原shader都放在Assets/Shaders/PostProcessing下。
+
+编写你自己的后处理特效也很简单，在Assets/Scripts/Volume下存放一些脚本。
+
+它们都是以xxxComponent，xxxRendererFeature的格式命名的。
+
+xxxComponent负责把后处理添加在显示列表内。我们以Chromatic Aberration为例，我们在Full Chromatic Aberration.shadergraph中存储了这些数据。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/6162822d-db04-46f4-ba9a-d7bf760fd84e)
+
+特别注意的是这里要使用_MainTex。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/59318066-1c48-4723-9bff-59bbb486996e)
+
+而相对应的，我们把这些数据都要写在ChromaticAberrationComponent内，格式如下，你可以发现里面的变量都和shadergraph中的数据相对应。（除了MainTex，这个是不需要写的）
+
+```
+[VolumeComponentMenuForRenderPipeline("Custom/Chromatic Aberration",typeof(UniversalRenderPipeline))]
+public class ChromaticAberrationComponent : VolumeComponent,IPostProcessComponent
+{
+    public BoolParameter isShow = new BoolParameter(false, true);
+    [Header("Settings")]
+    public FloatParameter offset = new FloatParameter(0.02f, true);
+    public FloatParameter speed = new FloatParameter(10, true);
+    public FloatParameter height = new FloatParameter(0.15f, true);
+    public BoolParameter onlyOri = new BoolParameter(false, true);
+
+    public bool IsActive()
+    {
+        return true;
+    }
+
+    public bool IsTileCompatible()
+    {
+        return false;
+    }
+
+}
+```
+
+当你在编写你的后处理脚本时，一种非常简单的操作方式就是，复制原有的一套脚本，然后打开，ctrl+f然后替换掉该脚本中所有的“ChromaticAberration”（或者类似的东西），改成你自己的。
+
+对于xxxRendererFeature同理，当你改完你的xxxComponent，在里面加上了该加的变量之后，在你新复制的xxxRendererFeature内直接替换掉原有的那些字符就可以了。
+
+唯一需要注意的是该脚本中的Render方法内的数据需要额外修改，我们这里仍然以ChromaticAberration为例，你会发现在Render方法内有几行赋值的操作。
+
+把这些赋值的代码改成你的变量就可以了。
+
+```
+        mat.SetFloat("_Offset", chromaticAberrationVolume.offset.value);
+        mat.SetFloat("_Speed", chromaticAberrationVolume.speed.value);
+        mat.SetFloat("_Height", chromaticAberrationVolume.height.value);
+        mat.SetFloat("_OnlyOri", System.Convert.ToInt32(chromaticAberrationVolume.onlyOri.value));
+```
+
+在改完脚本后，我们切回Assets根目录，有一个叫Universal Render Pipeline Asset_Renderer的文件。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/3763e618-e9a1-47a9-b6b8-59f54268ee71)
+
+你会发现之前内置的后处理都摆在这里，同样的，加上你的后处理就大功告成了。
 ***
+
 
 ### 物品系统
 
