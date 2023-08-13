@@ -1015,6 +1015,8 @@ typeWritter.TypeOpen("<color=red>text123</color>", false, 0, 0, textUI);
 
 _我知道你在想什么。停。_
 
+***
+
 模板内有四个新增的后处理。
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/8aee69ff-ef33-42d6-8814-f5d8b0cd38ee)
