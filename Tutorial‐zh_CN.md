@@ -1219,3 +1219,10 @@ PlayerPrefs.SetInt("vsyncMode", Convert.ToInt32(MainControl.instance.OverworldCo
 
 ## 导出时的注意事项
 
+* 导出正式版游戏时记得不要勾选开发构建，反之可以勾上，导出时可以查看报错。
+
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/37220453-2979-4a88-9d00-d2b5985b3ec4)
+
+* 在导出完毕之后，要把工程根目录下的Assets\LanguagePacks整个文件夹复制，然后粘贴在导出后的Undertale Changer Template_Data文件夹内，不然游戏会报错。
+
+
