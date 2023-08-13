@@ -6,7 +6,7 @@ Welcome to the Undertale Changer Template Wiki!
 
 The Undertale Changer Template is a Unity engine-based template used for creating Undertale fan games.
 
-If you want to learn in detail how to use this template, you can access the tutorial by clicking here after browsing this page.
+If you want to learn in detail how to use this template, you can access the tutorial by clicking [here](https://github.com/Bli-AIk/Undertale-Changer-Template/wiki/Tutorial) after browsing this page.
 
 ## Installation
 
