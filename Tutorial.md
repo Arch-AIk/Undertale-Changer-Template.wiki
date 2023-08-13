@@ -193,9 +193,7 @@ If you don't need camera following, you can remove this script:
 
 Here's the result after setting it up:
 
-![image](https://github.com/Bli-AIk/Und
-
-ertale-Changer-Template/assets/111052929/6bb41f7f-a6ea-431f-8b83-0180825fbbf4)
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/6bb41f7f-a6ea-431f-8b83-0180825fbbf4)
 
 Now the scene has a bit more structure; you can freely explore without flying off. However, there's no sound yet. We'll address this issue in "MainControlSummon."
 
