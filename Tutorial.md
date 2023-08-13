@@ -287,9 +287,7 @@ Our event explanation ends here. As for the other options inside "OverworldObjTr
 
 _Tips: If you stop running now and run again, you'll notice the player's position has moved._
 
-![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/410adbb
-
-6-8990-4cd6-a349-bd9218c24f3e)
+![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/410adbb6-8990-4cd6-a349-bd9218c24f3e)
 
 _This happens because when switching scenes, the destination coordinates are stored in "Assets/Resources/OverworldControl" as shown above, and the player is placed at these coordinates when the scene is loaded._
 
