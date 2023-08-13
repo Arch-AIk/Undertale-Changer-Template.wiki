@@ -1077,7 +1077,7 @@ public class ChromaticAberrationComponent : VolumeComponent,IPostProcessComponen
 }
 ```
 
-当你在编写你的后处理脚本时，一种非常简单的操作方式就是，复制原有的一套脚本，然后打开，ctrl+f然后替换掉该脚本中所有的“ChromaticAberration”（或者类似的东西），改成你自己的。
+当你在编写你的后处理脚本时，一种非常简单的操作方式就是，复制原有的xxxComponent，xxxRendererFeature——这么一套脚本，然后打开，ctrl+f然后替换掉该脚本中所有的“ChromaticAberration”（或者类似的东西），改成你自己的。
 
 对于xxxRendererFeature同理，当你改完你的xxxComponent，在里面加上了该加的变量之后，在你新复制的xxxRendererFeature内直接替换掉原有的那些字符就可以了。
 
