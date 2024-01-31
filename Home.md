@@ -26,7 +26,7 @@ Find the path where you just extracted the template, and confirm.
 
 ![Select Path](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/bb8848d1-5eec-45c2-aae4-0b442d355216)
 
-You should now see the corresponding project in Unity Hub, select (or install) the appropriate Unity Editor (2021.3.15f1c1 LTS and above, but currently not supporting the 2022 version), and launch it.
+You should now see the corresponding project in Unity Hub, select (or install) the appropriate Unity Editor (2021.3.15f1 LTS and above, but currently not supporting the 2022 version), and launch it.
 
 ## System Requirements
 
