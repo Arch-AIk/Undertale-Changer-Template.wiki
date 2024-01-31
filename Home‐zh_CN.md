@@ -25,7 +25,7 @@ Undertale Changer Template是一个基于Unity引擎的，用来制作Undertale�
 
 ![image](https://github.com/Bli-AIk/Undertale-Changer-Template/assets/111052929/bb8848d1-5eec-45c2-aae4-0b442d355216)
 
-你应该就能看到Unity Hub中有了对应的项目，选择（或者安装）合适的Unity编辑器（2021.3.15f1c1 LTS及以上，但目前不支持2022版），启动即可。
+你应该就能看到Unity Hub中有了对应的项目，选择（或者安装）合适的Unity编辑器（2021.3.15f1 LTS及以上，但目前不支持2022版），启动即可。
 
 ## 配置要求
 
