@@ -1,3 +1,14 @@
+# Warning  
+This tutorial was last updated on August 13, 2023, and there are significant differences between it and the current version of UCT (as of the time this warning was written—v1.0.7).  
+
+Therefore, this tutorial is for reference only. If you have any questions regarding the use of the template, feel free to contact me through various social media platforms.  
+
+Please note that issues should not be opened for template usage questions. Issues are meant for reporting template bugs. However, you are welcome to discuss this on GitHub.  
+
+If I have time in the future, I will write a new tutorial.  
+
+Thank you for your support.
+
 # Undertale Changer Template Wiki - Tutorial
 This text is translated by ChatGPT.
 ## Preface
